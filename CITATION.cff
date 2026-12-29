@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Top-100 German D2C & Shopify Shops BFSG / WCAG 2.2 AA & Overlay Benchmark 2027"
+message: "If you cite or republish findings from this dataset, please credit Liebreich Software as below."
+type: dataset
+authors:
+  - name: "Liebreich Software"
+    website: "https://liebreichsoftware.com"
+repository-code: "https://github.com/Liebreich-Software/bfsg-shopify-overlay-benchmark-2027"
+url: "https://liebreichsoftware.com/studien/top-100-shopify-shops-bfsg-overlay-2027/"
+license: CC-BY-4.0
+version: "2027.1.0"
+date-released: "2026-12-29"
+keywords:
+  - bfsg
+  - wcag-2-2
+  - accessibility
+  - shopify
+  - overlay
+  - eaa
+  - european-accessibility-act
+  - eu-compliance
+  - germany
+  - ed25519
+  - open-data
