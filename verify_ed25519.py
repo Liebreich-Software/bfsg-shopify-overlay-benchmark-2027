@@ -164,7 +164,7 @@ def main() -> int:
 
     if args.self_test:
         tampered = copy.deepcopy(doc)
-        tampered["entries"][0]["bfsg_score"] = 100
+        tampered["entries"][0]["bfsg_score_ssr_auto"] = 100
         t_res = verify_document(tampered, jwks)
         print(f"Tamper self-test    : {json.dumps(t_res, ensure_ascii=False)}")
         if t_res.get("valid") or t_res.get("status") != "TAMPERED":
